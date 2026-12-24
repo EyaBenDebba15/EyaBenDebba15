@@ -11,8 +11,9 @@ Engineering graduate from INSAT (Tunis, 2026). I build LLM pipelines and check w
 - **CRNS, Sfax (2024):** face and object detection on a Raspberry Pi for home surveillance.
 - **Primatec Engineering (2023):** a C++ vSomeIP application for an automotive gateway.
 
-## Project
+## Projects
 
+- [llm-causal-graph-extraction](https://github.com/EyaBenDebba15/llm-causal-graph-extraction): my final-year project. It extracts causal links from an expert document with LLMs, checks them with an LLM judge and quantifies them on data.
 - [face-recognition-attendance](https://github.com/EyaBenDebba15/face-recognition-attendance): attendance tracking with face recognition, MySQL, Arduino and Streamlit.
 
 ## Tools
