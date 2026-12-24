@@ -11,6 +11,10 @@ Engineering graduate from INSAT (Tunis, 2026). I build LLM pipelines and check w
 - **CRNS, Sfax (2024):** face and object detection on a Raspberry Pi for home surveillance.
 - **Primatec Engineering (2023):** a C++ vSomeIP application for an automotive gateway.
 
+## Project
+
+- [face-recognition-attendance](https://github.com/EyaBenDebba15/face-recognition-attendance): attendance tracking with face recognition, MySQL, Arduino and Streamlit.
+
 ## Tools
 
 Python, SQL, C++ · LangChain, LangGraph, vLLM · PyTorch, TensorFlow, Pandas, NumPy · OpenCV, dlib · Streamlit, MySQL, Git
