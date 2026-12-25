@@ -15,6 +15,7 @@ Engineering graduate from INSAT (Tunis, 2026). I build LLM pipelines and check w
 
 - [llm-causal-graph-extraction](https://github.com/EyaBenDebba15/llm-causal-graph-extraction): my final-year project. It extracts causal links from an expert document with LLMs, checks them with an LLM judge and quantifies them on data.
 - [face-recognition-attendance](https://github.com/EyaBenDebba15/face-recognition-attendance): attendance tracking with face recognition, MySQL, Arduino and Streamlit.
+- [facenet-webcam-recognition](https://github.com/EyaBenDebba15/facenet-webcam-recognition): real-time face recognition from a few photos, with a pretrained FaceNet model.
 
 ## Tools
 
